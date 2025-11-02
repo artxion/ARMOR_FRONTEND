@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Team – ARMOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Nunito Sans', sans-serif;
+      background: #fff9fb; /* Soft pinkish white */
+      color: #333;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+   
+    /* Team Section */
+    .team-section {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .team-section h1 {
+      font-size: 2.5rem;
+      color: #ef457e;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 1.15rem;
+      color: #777;
+      margin-bottom: 50px;
+    }
+
+    /* Team Grid */
+    .team-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      justify-items: center;
+      padding: 20px;
+    }
+
+    /* Card */
+    .team-card {
+      background: white;
+      border: 2px solid #ffc0cb;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 340px;
+      padding: 25px;
+      box-shadow: 0 8px 20px rgba(255, 91, 145, 0.1);
+      transition: all 0.4s ease;
+      cursor: pointer;
+      position: relative;
+      text-align: center;
+    }
+
+    .team-card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 15px 30px rgba(255, 91, 145, 0.25);
+      border-color: #ff5b91;
+    }
+
+    /* Circular Profile Images */
+    .profile-photo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #ff5b91;
+      object-fit: cover;
+      margin-bottom: 15px;
+      transition: transform 0.4s ease;
+    }
+
+    .team-card:hover .profile-photo {
+      transform: scale(1.08);
+    }
+
+    .team-card h3 {
+      font-size: 1.4rem;
+      color: #ff5b91;
+      margin: 10px 0;
+    }
+
+    .team-card p {
+      color: #444;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin: 5px 0;
+    }
+
+    /* Expanded animation */
+    .team-card.expanded {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(1.1);
+      z-index: 999;
+      width: 85%;
+      max-width: 500px;
+      background: white;
+      border: 3px solid #ff5b91;
+      box-shadow: 0 0 60px rgba(255, 91, 145, 0.4);
+      transition: all 0.4s ease-in-out;
+    }
+
+    /* Footer */
+    .simple-footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      color: #555;
+      border-top: 2px solid #ffc0cb;
+      background: white;
+      box-shadow: 0 -2px 10px rgba(255, 91, 145, 0.1);
+      margin-top: 60px;
+    }
+
+    /* Remove hover on mobile */
+    @media (max-width: 600px) {
+      .team-card:hover {
+        transform: none;
+        box-shadow: none;
+      }
+    }
+
+    header a {
+  text-shadow: 0 0 10px rgba(255, 43, 122, 0.6);
+  transition: all 0.3s ease;
+}
+
+header a:hover {
+  text-shadow: 0 0 20px rgba(255, 43, 122, 1);
+  transform: scale(1.05);
+}
+
+header a:active {
+  transform: scale(0.97);
+  text-shadow: 0 0 25px rgba(255, 43, 122, 1);
+}
+
+  </style>
+</head>
+
+<body class="team-page">
+
+  <!-- Header -->
+ <header style="text-align: center; padding: 20px 0; font-size: 32px; font-weight: 700; color: #ff2b7a; letter-spacing: 3px;">
+  <a href="index.html" style="text-decoration: none; color: #992d55; transition: all 0.3s ease;">
+    A.R.M.O.R
+  </a>
+  <div style="width: 100vw; height: 1.5px; background-color: #fd6099; margin: 8px 0 20px 0; border-radius: 2px;"></div>
+
+</header>
+
+<!-- Our Journey Section -->
+<section class="journey-section" style="text-align:center; padding:60px 20px; background:#fff; color:#444;">
+  <h1 style="font-size:2.4rem; color:#ff2b7a; margin-bottom:15px;">Our Journey</h1>
+  <div style="width: 120px; height: 4px; background-color: #ff2b7a; margin: 8px auto 20px auto; border-radius: 2px;"></div>
+  <div style="max-width:900px; margin:0 auto; font-size:1.15rem; line-height:1.8; text-align:justify; color:#555;">
+    <p>
+      It all started one evening when one of our team members received a frantic call from a friend who was being followed on her way home.
+      Her phone battery was dying, the police were far away, and the few people around didn’t realize she was in danger.
+      That feeling of helplessness — knowing help was so close yet unreachable — stayed with us.
+    </p>
+    <p>
+      We began talking about it the next day, and what started as a simple “What if there was a better way?” turned into late-night brainstorming sessions,
+      scribbles on hostel whiteboards, and heated discussions over tea in the college canteen.
+      We realized that most safety apps rely on internet connectivity or a smartphone, both of which can fail at the worst moments.
+      We wanted a solution that would never fail when a woman needed it most.
+    </p>
+    <p>
+      That’s how <strong>ARMOR</strong> was born — from a mix of frustration, empathy, and determination.
+      Our journey wasn’t easy: we faced funding gaps, technical roadblocks, and the daunting task of turning a college project into a market-ready solution.
+      But every time we heard another story of a woman feeling unsafe, it reminded us why we started.
+      Today, <strong>ARMOR</strong> isn’t just a gadget or an app — it’s a promise that no woman should ever feel alone in moments of danger.
+    </p>
+  </div>
+</section>
+
+
+  <!-- Team Section -->
+  <section class="team-section">
+    <h1>Meet Our Team</h1>
+    <div style="width: 120px; height: 4px; background-color: #ff2a78; margin: 8px auto 20px auto; border-radius: 2px;"></div>
+
+    <p class="subtitle">Transforming fear into confidence, one woman at a time, through innovative safety solutions</p>
+
+    <div class="team-container">
+      
+      <div class="team-card">
+        <img src="images/nilanjana.jpg" alt="Nilanjana Dutta" class="profile-photo">
+        <h3>Nilanjana Dutta</h3>
+        <p><strong>CEO</strong></p>
+        <p><strong>Portfolio:</strong> Tech Development (App/UI)</p>
+        <p><strong>Skill Set:</strong> Full-stack development, mobile app design, leadership</p>
+        <p><strong>Work Allotment:</strong> Lead developer of the ARMOR app, project coordination</p>
+      </div>
+
+      <div class="team-card">
+        <img src="images/sagnik.jpg" alt="Sagnik Datta" class="profile-photo">
+        <h3>Sagnik Datta</h3>
+        <p><strong>CTO</strong></p>
+        <p><strong>Portfolio:</strong> Hardware/Gadget Development</p>
+        <p><strong>Skill Set:</strong> Embedded systems, sensor integration, circuit design</p>
+        <p><strong>Work Allotment:</strong> Design and development of standalone safety gadget (hardware)</p>
+      </div>
+
+      <div class="team-card">
+        <img src="images/anusha.jpg" alt="Anusha Pal" class="profile-photo">
+        <h3>Anusha Pal</h3>
+        <p><strong>CTO</strong></p>
+        <p><strong>Portfolio:</strong> Hardware/Gadget Development</p>
+        <p><strong>Skill Set:</strong> Circuit prototyping, microcontroller programming</p>
+        <p><strong>Work Allotment:</strong> Assist in gadget prototyping, sensor interfacing, and testing</p>
+      </div>
+
+      <div class="team-card">
+        <img src="images/ashmit.jpg" alt="Ashmit Paul" class="profile-photo">
+        <h3>Ashmit Paul</h3>
+        <p><strong>CFO</strong></p>
+        <p><strong>Portfolio:</strong> Business & PR</p>
+        <p><strong>Skill Set:</strong> Communication, marketing, financial planning</p>
+        <p><strong>Work Allotment:</strong> Business strategy, market analysis, outreach, documentation</p>
+      </div>
+
+    </div>
+    <div style="max-width:900px; margin:0 auto; font-size:1.25rem; line-height:1.8; text-align:justify; color:#ff2c79;">
+    <p>
+      <strong>Stay protected even in the most isolated corners, when every other technology lets you down.</strong>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="simple-footer">
+    <p>© 2025 ARMOR. All Rights Reserved. INDIA</p>
+  </footer>
+
+  <script>
+    const cards = document.querySelectorAll(".team-card");
+
+    cards.forEach(card => {
+      card.addEventListener("click", () => {
+        if (card.classList.contains("expanded")) return;
+        card.classList.add("expanded");
+        setTimeout(() => {
+          card.classList.remove("expanded");
+        }, 4000);
+      });
+    });
+  </script>
+
+</body>
+</html>

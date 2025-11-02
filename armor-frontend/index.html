@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ARMOR – Smart Women Safety</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <!--<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">-->
+  <script defer src="js/script.js"></script>
+  <script defer src="js/form.js"></script>
+</head>
+
+
+<body>
+  
+  <!-- Splash Screen -->
+<div id="splash-screen">
+  <img src="images/logoBG.png" alt="ARMOR Logo">
+</div>
+
+  <!-- Overlay -->
+<div id="overlay" class="overlay" onclick="toggleSidebar()"></div>
+
+<!-- Sidebar -->
+<div id="sidebar" class="sidebar">
+  <a href="index.html">Home</a>
+  <a href="#vision">About Us</a>
+  <a href="#contact">Contact</a>
+</div>
+
+  <!-- Header -->
+  <!--<header>
+  <div class="left-header">
+    <span class="menu-icon" onclick="toggleSidebar()">☰</span>
+    <a href="index.html" class="brand-name">A.R.M.O.R</a>
+  </div>
+
+  <div class="logo-center">
+    <img src="images/logo.jpg" alt="ARMOR Logo">
+  </div>
+
+  <nav id="nav-auth">
+  <a href="login.html">Login</a>
+  <a href="register.html">Register</a>
+</nav>
+
+<div class="profile-dropdown" id="profile-dropdown" style="display: none;">
+  <div class="profile-icon">👨‍💼 My Profile</div>
+  <div class="dropdown-content">
+    <a href="profile.html">Profile Details</a>
+    <a href="#" onclick="logout()">Log Out</a>
+  </div>
+</div> -->
+<header>
+  <div class="left-header">
+    <span class="menu-icon" onclick="toggleSidebar()">☰</span>
+    <a href="index.html" class="brand-name">A.R.M.O.R</a>
+
+    <!--<a href="story.html" class="dropdown-trigger">Our Story</a>
+    <a href="reviews.html" class="extra-link">Reviews</a>-->
+    
+    <!--<div class="dropdown-header">
+      <span class="dropdown-trigger">SHOP  ˅</span>
+      <div class="dropdown-menu">
+        <a href="#">SAFESPHERE</a>
+        <a href="#">Other Accessories</a>
+        <a href="#">Customize</a>
+      </div>
+    </div>-->
+
+    <div class="dropdown-header">
+      <span class="dropdown-trigger">OUR STORY  ˅</span>
+      <div class="dropdown-menu">
+        <a href="#vision">VISION</a>
+        <a href="team.html">TEAM</a>
+      </div>
+    </div>
+
+    <div class="dropdown-header">
+  <a href="reviews.html" class="dropdown-trigger no-underline">REVIEWS</a>
+</div>
+
+<style>
+  .no-underline {
+    text-decoration: none;
+    color: inherit; /* keeps the same color as before */
+  }
+
+  .no-underline:hover {
+    text-decoration: none; /* prevents underline on hover */
+  }
+</style>
+
+  </div>
+
+  <div class="logo-center">
+    <img src="images/logo.jpg" alt="ARMOR Logo">
+  </div>
+
+  <nav id="nav-auth">
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+  </nav>
+
+  <div class="profile-dropdown" id="profile-dropdown" style="display: none;">
+    <div class="profile-icon">👨‍💼 My Profile</div>
+    <div class="dropdown-content">
+      <a href="profile.html">Profile Details</a>
+      <a href="#" onclick="logout()">Log Out</a>
+    </div>
+  </div>
+</header>
+
+
+
+</header>
+
+
+
+  <section class="hero">
+    <br></br>
+    <br></br>
+  <h1 id="hero-text">Your Personal Safety.Reinvented.</h1>
+
+  <div id="hero-content" style="opacity: 0;">
+    <p>ARMOR is a two-level protection system: a powerful app and a smart wearable that work together to keep women safe—anytime, anywhere.</p>
+    <br></br>
+    <p style="font-size: 24px; font-weight: bold; font-family: 'Nunito Sans', sans-serif;">
+  YOU WANT IT? WE GOT IT!
+</p>
+
+    <br>
+    <a href="#features" class="btn">Discover How</a>
+  </div>
+</section>
+
+
+  <!--<section id="features" class="features">
+    <h2>FEATURES</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>ARMOR App</h3>
+        <ul>
+          <li>Live Location Sharing</li>
+          <li>Panic, Warning, Alert Modes</li>
+          <li>Audio & Video Recording</li>
+          <li>Verified Users Only</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>SafeSphere Gadget</h3>
+        <ul>
+          <li>Works Without Phone/Internet</li>
+          <li>Discreet Design</li>
+          <li>Emotion-Based SOS</li>
+          <li>Silent Location Sharing</li>
+        </ul>
+      </div>
+    </div>
+  </section>-->
+<!-- 🌸 FEATURES SECTION START -->
+<section id="features" class="features-section">
+  <h2 class="features-title">FEATURES</h2>
+  <div style="width: 50%; height: 4px; background-color: #ffdbe8; margin: 8px auto 20px auto; border-radius: 2px;"></div>
+  <!-- ARMOR App -->
+  <div class="feature-block feature-left">
+    <div class="feature-text">
+      <h3><span class="highlight">ARMOR App</span></h3>
+      <h4>Software Technology</h4>
+      <p>
+        <b>○ Instant Notifications:</b> Sends immediate alerts and live location to police, emergency contacts, and nearby users.<br>
+        <b>○ Quick Response Buttons:</b> Equipped with Panic, Warning, and Alert buttons for rapid emergency action.<br>
+        <b>○ Audio/Video Recording:</b> Captures real-time evidence during critical situations.<br>
+        <b>○ Fingerprint-Based Access:</b> Ensures secure and private access to the app’s features.<br>
+        <b>○ Verified Users Only:</b> Restricted to users verified through Aadhaar, Passport, or Police ID to prevent misuse.<br>
+      </p>
+    </div>
+    <div class="feature-image">
+      <img src="images/app.png" alt="ARMOR App">
+    </div>
+  </div>
+
+  <!-- SafeSphere Gadget -->
+  <div class="feature-block feature-right">
+    <div class="feature-image">
+      <img src="images/gadget.png" alt="SafeSphere Gadget">
+    </div>
+    <div class="feature-text">
+      <h3><span class="highlight">SafeSphere Gadget</span></h3>
+      <h4>Hardware Technology</h4>
+      <p>
+        A standalone ESP32-based smart gadget that works without internet or smartphone.<br>
+        <b>○ Emergency Alarm:</b> Loud alert with live location to police & contacts.<br>
+        <b>○ Discreet Mode:</b> Silent location sharing if tracking is suspected.<br>
+        <b>○ Video Recording:</b> Captures real-time evidence.<br>
+        <b>○ Design:</b> Hidden wearable (e.g., pendant) for discreet use.
+      </p>
+    </div>
+  </div>
+
+    <!-- Coming Soon -->
+  <div class="feature-block feature-left">
+    <div class="feature-text">
+      <h3><span class="highlight">Coming Soon</span></h3>
+      <h4>Next-Gen Intelligent Safety System</h4>
+      <p>
+        <b>○ AI-Powered Emotion Detection:</b> Uses ECG and voice analysis to sense fear or distress.<br>
+        <b>○ Automatic SOS Activation:</b> Responds instantly even if the smartphone is snatched or offline.<br>
+        <b>○ Smart Signal Processing:</b> Employs advanced AI for real-time emergency recognition.<br>
+        <b>○ Future Vision:</b> Continuous R&D toward predictive, emotion-driven safety responses.<br>
+      </p>
+    </div>
+    <div class="feature-image">
+      <img src="images/ecg.png" alt="AI Emotion Detection">
+    </div>
+  </div>
+
+  <br>
+  <div class="shop-now-container">
+  <a href="show.html" class="shop-now-btn">SHOP NOW</a>
+  </div>
+</section>
+<!-- 🌸 FEATURES SECTION END -->
+
+
+<style>
+.features-section {
+  background: linear-gradient(to bottom, #ff4c94 0%, #ff83b1 50%, #ffa5c8 80%, #ffe6f0 100%);
+  color: white;
+  padding: 80px 10%;
+  text-align: center;
+}
+
+
+.features-title {
+  font-size: 2.8em;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255, 0, 128, 0.5);
+  margin-bottom: 60px;
+}
+
+.feature-block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+  flex-wrap: wrap;
+}
+
+.feature-left .feature-text {
+  text-align: left;
+}
+
+.feature-right .feature-text {
+  text-align: right;
+}
+
+.feature-text {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+  font-size: 1.15em;
+  line-height: 1.8;
+  color: #fff;
+}
+
+.feature-text h3 {
+  font-size: 2em;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.feature-text h4 {
+  font-size: 1.25em;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #fff3f7;
+}
+
+.feature-text .highlight {
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255, 0, 128, 0.8);
+}
+
+.feature-image {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  justify-content: center;
+}
+
+.feature-image img {
+  width: 420px;
+  max-width: 100%;
+  border-radius: 0;
+  box-shadow: none;
+  transition: none;
+}
+
+.feature-image img:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+
+/* 🌸 Responsive */
+@media (max-width: 900px) {
+  .feature-block {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .feature-text {
+    text-align: center !important;
+  }
+
+  .feature-image {
+    margin-top: 25px;
+  }
+}
+</style>
+
+  
+
+<!-- SHOP NOW Button Below Features -->
+
+
+
+<!-- Emergency Section -->
+<section class="emergency-section">
+  <h2>IN EMERGENCY? We're here for you 24/7.</h2>
+  <p class="typewriter-text"></p>
+  <br>
+  <br>
+  <br>
+  <div class="emergency-container">
+    <!-- Left Half -->
+    <div class="emergency-left">
+      <ul>
+        <br>
+        <li><a href="map.html">LOCATE YOURSELF</a></li>
+        <br>
+        <li><a href="map.html">FIND NEAREST HELP</a></li>
+        <br>
+        <li><a href="map.html">SHARE LOCATION QUICKLY</a></li>
+        <br>
+      </ul>
+    </div>
+
+    <!-- Right Half (Map) -->
+    <!-- Right Half (Live Location Map) -->
+<div class="emergency-right">
+  <div class="emergency-map" style="width: 100%; height: 100%;">
+    <br>
+    <iframe 
+      id="liveMapFrame"
+      width="100%" 
+      height="100%" 
+      style="border:0; border-radius: 10px;" 
+      allowfullscreen 
+      loading="lazy">
+    </iframe>
+  </div>
+</div>
+  </div>
+<br>
+<br>
+  <div class="explore-buttons" style="text-align: center; margin-top: 30px;">
+  <a href="#features" class="shop-now-btn" style="margin-right: 20px;">Explore the App</a>
+  <a href="#features" class="shop-now-btn">See the Gadget</a>
+</div>
+
+</section>
+
+<br>
+<!-- Vision Section -->
+<section id="vision" class="vision-section">
+  <div class="vision-content">
+    <h2>Our Vision</h2>
+    <br>
+    <p>
+      At <strong>ARMOR</strong>, we are committed to transforming fear into confidence, empowering women 
+      to move freely and without apprehension. Our innovative solutions integrate cutting-edge technology 
+      with the power of human connection — sending instant alerts not only to law enforcement 
+      and emergency contacts, but also to verified individuals in the vicinity, 
+      creating a crowd-sourced safety network. Even in the absence of internet connectivity, 
+      our standalone gadget ensures uninterrupted protection. 
+      Leveraging AI-driven emotion recognition and ECG-based distress detection, 
+      our system can automatically trigger SOS alerts in moments of danger. 
+      Our vision is clear: Safety is not a privilege — it is a fundamental right, and we are dedicated to building a safer tomorrow for women everywhere.
+    </p>
+    <br>
+    <br>
+    <br>
+    <h2>About Us</h2>
+    <br>
+    <p>
+      At <strong>ARMOR</strong>, we are on a mission to redefine women’s safety with innovation, empathy, and unwavering commitment. 
+      We believe that safety is not a privilege but a fundamental right — a right that every woman should have access to, 
+      whether she is walking home from work in a bustling city, traveling alone, or living in a remote village.
+      <br><br>
+      Our journey began with a realization — existing safety tools often fail when they are needed the most. 
+      Poor network connectivity, lack of real-time local support, and delayed emergency responses leave women vulnerable. 
+      To bridge this gap, we created <strong>ARMOR</strong>, a complete safety ecosystem that works anytime, anywhere, under any circumstances.
+      <br><br>
+      Our crowd-powered safety app goes beyond traditional SOS systems — it notifies not only emergency contacts and the police 
+      but also nearby verified individuals, creating an instant community-powered response. 
+      Even in isolated areas or during network outages, our <strong>SafeSphere</strong> standalone gadget ensures help is always within reach — 
+      no internet, no smartphone, no compromises.
+      <br><br>
+      What makes <strong>ARMOR</strong> truly revolutionary is our integration of AI-driven emotion recognition and ECG-based distress detection, 
+      which can automatically send an SOS in situations where the victim cannot manually call for help. 
+      We also incorporate live location tracking, camera modules, and evidence recording, ensuring both prevention and justice.
+      <br><br>
+      Our vision is clear: to create a world where women live free from fear — where technology, human connection, and resilience 
+      come together to protect, empower, and transform lives. With <strong>ARMOR</strong>, we are not just offering a product — 
+      we are building a <strong>safer tomorrow</strong>.
+    </p>
+    <br>
+  </div>
+</section>
+
+
+
+<br>
+<br>
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section">
+  <h2>Contact Us</h2>
+  <p>If you have any questions, suggestions, or feedback — we’d love to hear from you.</p>
+  <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks for reaching out!');">
+    <input type="text" name="contact-name" placeholder="Your Name" required>
+    <input type="email" name="contact-email" placeholder="Your Email" required>
+    <textarea name="contact-message" rows="5" placeholder="Your Question or Suggestion" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+
+
+  <footer>
+    <p>© 2025 ARMOR. All Rights Reserved.INDIA</p>
+  </footer>
+
+  <script>
+  let iframe = document.getElementById('liveMapFrame');
+
+  function updateMapWithLocation(lat, lon) {
+    const mapSrc = `https://maps.google.com/maps?q=${lat},${lon}&z=15&output=embed`;
+    iframe.src = mapSrc;
+  }
+
+  function startTrackingLocation() {
+    if (navigator.geolocation) {
+      navigator.geolocation.watchPosition(position => {
+        const lat = position.coords.latitude;
+        const lon = position.coords.longitude;
+        updateMapWithLocation(lat, lon);
+      }, error => {
+        // If user blocks permission or error occurs
+        console.error('Geolocation error:', error);
+        iframe.src = "https://maps.google.com/maps?q=India&z=5&output=embed";
+      }, {
+        enableHighAccuracy: true,
+        maximumAge: 0,
+        timeout: 5000
+      });
+    } else {
+      iframe.src = "https://maps.google.com/maps?q=India&z=5&output=embed";
+    }
+  }
+
+  // Start tracking when DOM is ready
+  document.addEventListener("DOMContentLoaded", startTrackingLocation);
+</script>
+
+
+
+</body>
+</html>
